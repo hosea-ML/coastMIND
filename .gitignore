@@ -1,3 +1,4 @@
+
 # Virtual environments
 .venv/
 venv/
@@ -28,17 +29,22 @@ htmlcov/
 Thumbs.db
 desktop.ini
 
-# Model checkpoints and large generated model files
+# Model checkpoints
 *.pt
 *.pth
 *.ckpt
 *.safetensors
 
-# Generated experiment outputs
+# Allow the trained CoastMind checkpoint
+!outputs/
 outputs/*
-!outputs/.gitkeep
+!outputs/coastmind_checkpoint.pt
 
-# Temporary and log files
+# Generated experiment outputs
 *.log
 *.tmp
 *.temp
+
+# Frontend dependencies and build files
+frontend/node_modules/
+frontend/dist/

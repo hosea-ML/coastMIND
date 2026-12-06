@@ -1,0 +1,17 @@
+
+fastapi==0.148.0
+uvicorn[standard]==0.54.0
+numpy==2.5.3
+pydantic==2.14.1
+requests==2.34.2
+beautifulsoup4==4.15.0
+torch==2.14.1
+transformers==5.26.0
+sentence-transformers==6.3.0
+huggingface-hub==2.6.0
+scikit-learn==1.9.1
+safetensors==0.8.0
+tokenizers==0.23.3
+matplotlib==3.11.2
+pandas==3.0.6
+scipy==1.18.1
